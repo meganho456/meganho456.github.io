@@ -1,0 +1,103 @@
+<html lang="en">
+    <head>
+        <title>ML Interview 50 — Megan Ho</title>
+        <link href="styles.css" rel="stylesheet"/>
+
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap" rel="stylesheet">
+        <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous">
+        
+        <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous">
+        <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.8.1/font/bootstrap-icons.css" rel="stylesheet" />
+    </head>
+
+    <body>
+        <main>
+            <!-- Navigation -->
+            <nav class="navbar navbar-expand-lg navbar-dark">
+                <div class="container">
+                    <a class="navbar-brand" href="index.html"><h3 class="bi bi-house-door-fill"></h3></a>
+                    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation"><span class="navbar-toggler-icon"></span></button>
+                    <div class="collapse navbar-collapse" id="navbarSupportedContent">
+                        <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
+                            <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+                            <li class="nav-item"><a class="nav-link" href="resume.html">Resume</a></li>
+                            <li class="nav-item"><a class="nav-link" href="projects.html">Projects</a></li>
+                        </ul>
+                    </div>
+                </div>
+            </nav>
+
+                        <!-- ML Interview 50 Section-->
+            <section>
+                <div class="container">
+                    <div class="text-center mb-5">
+                        <h1><span class="subtitle fw-light">ML Interview 50</span></h1>
+                        <p class="text-gray">December 2026 · in progress (5 of 50 published)</p>
+                    </div>
+                    <div class="row justify-content-center">
+                        <div class="col-lg-11 col-xl-9 col-xxl-8">
+                            <div class="card bg-dark text-white shadow rounded-2 border-0 mb-5">
+                                <div class="card-body p-4">
+                                    <p>An animated explainer series for the machine-learning concepts CS graduates are asked about in interviews and online assessments: 50 short videos planned, each opening with the interview question and animating the mechanism behind the answer. The first five are published on my YouTube channel, <a href="https://www.youtube.com/@meganhoalgorithms">Algorithms Animated by Megan Ho</a>.</p>
+                                    <div class="ratio ratio-16x9 mb-4">
+                                        <iframe src="https://www.youtube.com/embed/videoseries?list=PLF7eZXQjIDdc" title="ML Interview 50 — playlist" allowfullscreen></iframe>
+                                    </div>
+                                    <p>
+                                        <a class="btn btn-dark border border-secondary" href="https://www.youtube.com/playlist?list=PLF7eZXQjIDdc">Watch the playlist</a>
+                                        <a class="btn btn-dark border border-secondary" href="https://github.com/meganho456/ml-interview-50-manim">View the code on GitHub</a>
+                                        <a class="btn btn-dark border border-secondary" href="projects.html">Back to projects</a>
+                                    </p>
+                                </div>
+                            </div>
+                            <div class="card bg-dark text-white shadow rounded-2 border-0 mb-5">
+                                <div class="card-body p-4">
+                                    <h3 class="text-gradient fw-bolder">Published so far</h3>
+                                    <ol>
+                                        <li><a href="https://www.youtube.com/watch?v=2Eih6WvK4WM">Bias–Variance Tradeoff</a></li>
+                                        <li><a href="https://www.youtube.com/watch?v=tzVVUS-ac04">Precision vs Recall</a></li>
+                                        <li><a href="https://www.youtube.com/watch?v=tsXh3uFE1pI">Gradient Descent &amp; Learning Rate</a></li>
+                                        <li><a href="https://www.youtube.com/watch?v=HM5d-S3mEVA">Train/Validation/Test Split &amp; Data Leakage</a></li>
+                                        <li><a href="https://www.youtube.com/watch?v=DriagqAZ-Pk">ROC Curve &amp; AUC</a></li>
+                                    </ol>
+                                    <h3 class="text-gradient fw-bolder">What each video includes</h3>
+                                    <ul>
+                                        <li>The interview question, stated up front.</li>
+                                        <li>Plain-English intuition, then the mechanism animated — thresholds sweeping, curves tracing, fits morphing.</li>
+                                        <li>One trap interviewers probe.</li>
+                                        <li>The formula or short Python behind it, a one-line recap, and a likely follow-up.</li>
+                                    </ul>
+                                    <p>The full curriculum runs Foundations, Evaluation &amp; Statistics, Models, Training &amp; Optimization, Data, and Applied/System topics. The Manim scene code and narration scripts are in the <a href="https://github.com/meganho456/ml-interview-50-manim">GitHub repository</a>.</p>
+                                </div>
+                            </div>
+                            <div class="card bg-dark text-white shadow rounded-2 border-0 mb-5">
+                                <div class="card-body p-4">
+                                    <h3 class="text-gradient fw-bolder">How I made it</h3>
+                                    <p>I built this as a study and teaching project, checking that I could explain and defend every concept the way an interviewer would probe it. Each scene is a self-contained Python file using Manim, keeping a consistent visual language across the series.</p>
+                                    <p>The narration is Kokoro (af_heart), a generic synthetic English voice — it is not my voice and is not a clone or imitation of it. Every video carries that disclosure. Examples and code are my own; this is an independent study project and is not affiliated with or endorsed by any employer or course.</p>
+                                    <h3 class="text-gradient fw-bolder">Skills</h3>
+                                    <p>Python, Manim, machine learning, statistics, model evaluation, technical writing and explanation, and video production.</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+        </main>
+
+        <!-- Footer-->
+        <footer>
+            <div class="row align-items-center justify-content-between">
+                <div class="col-auto">
+                    <div>Copyright, Your Website 2023</div>
+                </div>
+                <div class="col-auto">
+                    <a href="#">Terms</a>
+                </div>
+            </div>
+        </footer>
+
+        <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js" integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz" crossorigin="anonymous"></script>
+    </body>
+</html>
